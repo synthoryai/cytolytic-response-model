@@ -1,0 +1,154 @@
+{
+  "assays": {
+    "GSE25055": {
+      "composite_mean": {
+        "cytolytic": 8.681759689491287,
+        "proliferation": 8.63476442219947,
+        "t_cell_proxy": 9.278264750801386
+      },
+      "composite_sample_sd": {
+        "cytolytic": 1.0138525950073318,
+        "proliferation": 0.6843851950926503,
+        "t_cell_proxy": 1.033429991059492
+      },
+      "eligible": 287,
+      "excluded": 23,
+      "finite_values": 2296,
+      "overlapping_exclusions": {
+        "age": 0,
+        "arm": 0,
+        "er": 5,
+        "her2": 19,
+        "response": 4
+      },
+      "platform": "GPL96",
+      "screened": 310
+    },
+    "GSE32646": {
+      "composite_mean": {
+        "cytolytic": 9.069258141302472,
+        "proliferation": 8.193791013882715,
+        "t_cell_proxy": 7.541798574604934
+      },
+      "composite_sample_sd": {
+        "cytolytic": 1.099427442388059,
+        "proliferation": 1.3440531309510306,
+        "t_cell_proxy": 1.3331826060472223
+      },
+      "eligible": 81,
+      "excluded": 34,
+      "finite_values": 648,
+      "overlapping_exclusions": {
+        "age": 0,
+        "arm": 0,
+        "er": 0,
+        "her2": 34,
+        "response": 0
+      },
+      "platform": "GPL570",
+      "screened": 115
+    },
+    "GSE41998": {
+      "composite_mean": {
+        "cytolytic": 6.845049107142856,
+        "proliferation": 6.339459821428574,
+        "t_cell_proxy": 6.467629464285714
+      },
+      "composite_sample_sd": {
+        "cytolytic": 1.0738993925058442,
+        "proliferation": 0.9996577396009654,
+        "t_cell_proxy": 0.5915378672606801
+      },
+      "eligible": 112,
+      "excluded": 167,
+      "finite_values": 896,
+      "overlapping_exclusions": {
+        "age": 0,
+        "arm": 152,
+        "er": 0,
+        "her2": 28,
+        "response": 26
+      },
+      "platform": "GPL571",
+      "screened": 279
+    }
+  },
+  "augmented_coefficients": [
+    -1.1471556062015,
+    -0.1629784039968761,
+    -1.3643391547455694,
+    0.569344104257468,
+    -0.17632187775092054,
+    0.025052959966552966
+  ],
+  "baseline_coefficients": [
+    -1.1461818141985138,
+    -0.16106120509934996,
+    -1.3642235594764154,
+    0.5681179633979916,
+    -0.1568359520701834
+  ],
+  "cohorts": {
+    "GSE32646": {
+      "augmented": {
+        "auc": 0.7525252525252525,
+        "brier": 0.13707288229828088,
+        "log_loss": 0.4302995148472487
+      },
+      "baseline": {
+        "auc": 0.7515151515151515,
+        "brier": 0.13694055259128907,
+        "log_loss": 0.43032255580318235
+      },
+      "interval_95": [
+        -0.000801817334339405,
+        0.0008745469245017756
+      ],
+      "log_loss_improvement": 2.3040955933695347e-05,
+      "n": 81,
+      "non_pcr": 66,
+      "pcr": 15,
+      "retrospective": {
+        "maximum_bootstrap_upper": 0.0061803148934289846,
+        "maximum_possible_mean": 0.004762651578361181,
+        "upper_below_margin": true
+      },
+      "seed": 840218,
+      "verdict": "weakened"
+    },
+    "GSE41998": {
+      "augmented": {
+        "auc": 0.6739547372458765,
+        "brier": 0.1990899438642519,
+        "log_loss": 0.5928793449408397
+      },
+      "baseline": {
+        "auc": 0.6728039892596854,
+        "brier": 0.19923007526861933,
+        "log_loss": 0.593391087466807
+      },
+      "interval_95": [
+        -0.00041667879439187826,
+        0.0014985835062562138
+      ],
+      "log_loss_improvement": 0.0005117425259674959,
+      "n": 112,
+      "non_pcr": 79,
+      "pcr": 33,
+      "retrospective": {
+        "maximum_bootstrap_upper": 0.00480645519577921,
+        "maximum_possible_mean": 0.0038510406667110553,
+        "upper_below_margin": true
+      },
+      "seed": 840217,
+      "verdict": "weakened"
+    }
+  },
+  "development": {
+    "n": 287,
+    "non_pcr": 235,
+    "pcr": 52
+  },
+  "meaningful_gain_nats": 0.01,
+  "primary_verdict": "weakened"
+}
