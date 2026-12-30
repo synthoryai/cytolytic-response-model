@@ -1,6 +1,6 @@
 # How much could two RNA markers improve prediction?
 
-Adding GZMA and PRF1 to a breast cancer response model changed its predictions too little to reach the planned gain, even with the most favorable possible outcomes.
+For these patients and fitted probabilities, adding GZMA and PRF1 changed breast cancer response predictions too little to reach the planned gain under any assignment of binary outcomes.
 
 [Interactive article](https://synthoryai.github.io/cytolytic-response-model/) · [Methods and decisions](METHODS.md) · [Full verification runs](https://github.com/synthoryai/cytolytic-response-model/actions/workflows/verify.yml) · [CSV](docs/estimates.csv) · [JSON](docs/evidence.json)
 
@@ -18,7 +18,7 @@ For these exact patients and predictions, no assignment of binary outcomes could
 
 The run rebuilds cohort-specific preprocessing, the two ridge models, predictions, bootstrap intervals and a retrospective feasibility bound. The validation cohorts use their own predictor distributions for scaling.
 
-The starting inputs are Three GEO series matrices and three platform annotation files. [Manifest](inputs.json) · [Reference answers](expected.json) · [Study implementation](study.py)
+Inputs include three GEO series matrices and three platform annotation files. [Manifest](inputs.json) · [Reference answers](expected.json) · [Study implementation](study.py)
 
 Use 64-bit CPython 3.13.5. The example below uses Windows PowerShell.
 

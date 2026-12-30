@@ -7,7 +7,7 @@
   "scope": "The run rebuilds cohort-specific preprocessing, the two ridge models, predictions, bootstrap intervals and a retrospective feasibility bound. The validation cohorts use their own predictor distributions for scaling.",
   "next": "Freeze a new model and check its attainable improvement before revealing outcomes in new validation cohorts.",
   "field": "Breast oncology · Prediction modeling",
-  "lead": "Adding GZMA and PRF1 to a breast cancer response model changed its predictions too little to reach the planned gain, even with the most favorable possible outcomes.",
+  "lead": "For these patients and fitted probabilities, adding GZMA and PRF1 changed breast cancer response predictions too little to reach the planned gain under any assignment of binary outcomes.",
   "question": "Does a pretreatment cytolytic RNA score improve prediction of pathologic complete response to neoadjuvant chemotherapy?",
   "method": "We trained two ridge logistic models in GSE25055 (287 patients, 52 complete responses). Both used age, estrogen receptor status, MKI67 and CD3D/CD3E. One added mean log expression of GZMA and PRF1. Validation used retrospective HER2-negative subsets of two other cohorts.",
   "results": "There were 33 complete responses among 112 patients in GSE41998 and 15 among 81 in GSE32646. After fitting on 287 patients, observed log-loss gains were +0.000512 nats per patient in 112 patients and +0.000023 in 81. Both 95% intervals included zero. The prespecified gain was +0.010. Both tests weakened the planned gain hypothesis.",
